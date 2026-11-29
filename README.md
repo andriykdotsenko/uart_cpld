@@ -68,9 +68,9 @@ PuTTY (or any serial terminal): connection type Serial, the adapter's COM port, 
 
 ## Results on hardware
 
-**Oscilloscope:** one TX frame of the character `O` (`0x4F` = `0100 1111`). After the start bit the bits come LSB first: `1 1 1 1 0 0 1 0`, then the stop bit. Bit width ≈ 8.7 µs.
+**Oscilloscope:** one TX frame of the space character (`0x20` = `0010 0000`). After the start bit the bits come LSB first: `0 0 0 0 0 1 0 0`, then the stop bit. Bit width ≈ 8.7 µs.
 
-![UART frame 0x4F](images/uart_frame.jpg)
+![UART frame](images/uart_frame.png)
 
 **Terminal:** `HELLO WORLD` received by PuTTY.
 
