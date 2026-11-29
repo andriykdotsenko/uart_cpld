@@ -45,15 +45,16 @@ At 50 MHz and 115200 baud one bit lasts `50 000 000 / 115 200 ≈ 434` clock cyc
 - The board was powered from an Arduino board, used only as a 3.3 V power source (no data connection), because a separate power cable for the CPLD board was not available at the time
 - Adapter `VCC` is not connected; only `TXD`, `RXD` and `GND` go to the board
 - One common-anode 7-segment display with current-limiting resistors
+- `tx` and `rx` use PIN_50 and PIN_51, which also drive the on-board LEDs, so the LEDs flicker during transmission
 
 ### Pin assignments
 
 | Signal | Pin |
 |---|---|
 | `clk` | PIN_64 |
-| `tx` | PIN_? |
-| `rx` | PIN_? |
-| `seg[6:0]` | PIN_?, ?, ?, ?, ?, ?, ? (bit 6 → bit 0) |
+| `tx` | PIN_50 |
+| `rx` | PIN_51 (weak pull-up on) |
+| `seg[6:0]` | PIN_58, 57, 56, 55, 54, 53, 52 (bit 6 → bit 0) |
 
 ## Terminal settings
 
